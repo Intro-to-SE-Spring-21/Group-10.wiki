@@ -19,7 +19,7 @@ User must have the ability to create an account <br>
 * All of the users data is still there after logout
 * "Follow" another user to see if it works properly
 ## Class Diagram:
-
+![](https://github.com/Intro-to-SE-Spring-21/Group-10/blob/main/Wiki/UserClass.PNG)
 
 ## User Story 2: Tweets
 User should have the ability to make, edit, and like tweets <br>
