@@ -38,7 +38,7 @@ User should have the ability to make, edit, and like tweets <br>
 * See if tweet can be tracked back to the user who posted it
 * "Like" a tweet to see if it will keep count of who liked it
 ## Class Diagram:
-
+![](https://github.com/Intro-to-SE-Spring-21/Group-10/blob/main/Wiki/TweetClass.PNG)
 
 ## User Story 3: Pages
 A variety of different Pages should display for the user's interests <br>
