@@ -20,6 +20,7 @@ User must have the ability to create an account <br>
 * "Follow" another user to see if it works properly
 ## Class Diagram:
 ![](https://github.com/Intro-to-SE-Spring-21/Group-10/blob/main/Wiki/UserClass.PNG)
+## Sequence Diagram:
 
 ## User Story 2: Tweets
 User should have the ability to make, edit, and like tweets <br>
@@ -39,6 +40,7 @@ User should have the ability to make, edit, and like tweets <br>
 * "Like" a tweet to see if it will keep count of who liked it
 ## Class Diagram:
 ![](https://github.com/Intro-to-SE-Spring-21/Group-10/blob/main/Wiki/TweetClass.PNG)
+## Sequence Diagram:
 
 ## User Story 3: Pages
 A variety of different Pages should display for the user's interests <br>
@@ -56,3 +58,4 @@ A variety of different Pages should display for the user's interests <br>
 ## Acceptance Test
 * Confirm the homepage works by logging into an account and editing something
 * Confirm the explore page works by finding other users through it
+## Sequence Diagram:
