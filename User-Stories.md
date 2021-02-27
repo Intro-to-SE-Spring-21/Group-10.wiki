@@ -18,6 +18,8 @@ User must have the ability to create an account <br>
 * Attempt creating an account and confirm that user can relog into it
 * All of the users data is still there after logout
 * "Follow" another user to see if it works properly
+## Class Diagram:
+
 
 ## User Story 2: Tweets
 User should have the ability to make, edit, and like tweets <br>
@@ -35,6 +37,8 @@ User should have the ability to make, edit, and like tweets <br>
 * Create a tweet to see if it will post right
 * See if tweet can be tracked back to the user who posted it
 * "Like" a tweet to see if it will keep count of who liked it
+## Class Diagram:
+
 
 ## User Story 3: Pages
 A variety of different Pages should display for the user's interests <br>
