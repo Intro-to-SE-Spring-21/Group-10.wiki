@@ -15,3 +15,7 @@
 * Remaining tasks divided up between members
 * More discussion on implementation
 
+## 3/26/2021 3:00P.M.
+* Finalizing code and joining it together
+* Making sure we all know what's going on
+* Tying loose ends
