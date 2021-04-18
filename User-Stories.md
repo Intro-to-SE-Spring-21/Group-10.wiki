@@ -5,7 +5,7 @@ User must have the ability to create an account <br>
 **Priority:** High <br>
 **Risk:** High <br>
 **Story Points:** 5 <br>
-## SubStories
+## Substories
 * User can create an account with a unique username and password
 * User's account is protected and can only be used by the user
 * User has the ability to "follow" other users and see what they post
@@ -27,7 +27,7 @@ User should have the ability to make, edit, and like tweets <br>
 **Priority:** High <br>
 **Risk:** High <br>
 **Story Points:** 5 <br>
-## SubStories
+## Substories
 * User needs the ability to make a tweet
 * User needs the ability to edit said tweet and add to it delete from it
 * Tweet needs to be able to be "liked" by other users and the system show it
@@ -47,7 +47,7 @@ A variety of different Pages should display for the user's interests <br>
 **Priority:** Medium <br>
 **Risk:** Medium <br>
 **Story Points:** 4 <br>
-## SubStories
+## Substories
 * A main page needs to be shown for the user that has who they follow and what they have posted
 * A page needs to be shown that people can find other people 
 * A home page needs to be shown that shows what the user themselves have posted
@@ -59,3 +59,47 @@ A variety of different Pages should display for the user's interests <br>
 * Confirm the homepage works by logging into an account and editing something
 * Confirm the explore page works by finding other users through it
 ## Sequence Diagram:
+## User Story 4: Follow & Unfollow
+**Priority:** Low <br>
+**Risk:** Low <br>
+**Story Points:** 3 <br>
+## Substories
+* A user can navigate to another user and choose to follow/unfollow
+* Upon changing the follow status of the user, the page should reflect this change
+## Task Breakdown
+* Create the functionality to navigate to another user's page
+* Using CSS/HTML, allow the user to see the change in status
+* Using JS, track and store the change in status
+## Acceptance Test
+* Confirm that the page visually reflects the change in status
+* Confirm that the change in status is properly tracked and stored in the code
+## User Story 5: Post Interactions
+**Priority:** Low <br>
+**Risk:** Low <br>
+**Story Points:** 3 <br>
+## Substories
+* A user can like/dislike posts
+* A user can 'retweet' or share a post
+## Task Breakdown
+* Create buttons for each of the interactions on each of the posts
+* Add in functions that allow the post interactions to take place
+## Acceptance Test
+* Confirm that each post has the appropriate buttons attached
+* Confirm that each of the buttons performs the appropriate actions
+* Confirm that each of the actions are performed correctly
+## User Story 6: Functions
+**Priority:** Low <br>
+**Risk:** Low <br>
+**Story Points:** 3 <br>
+## Substories
+* Each post should display the amount of likes each post has accumulated
+* Each user should be able to view the total number of likes over the account lifetime
+## Task Breakdown
+* Create code that tallies each like that a post receives
+* Display the tallied number of likes in the appropriate post
+* Create code that adds up all tallied likes for the respective account
+* Create a section in the user's homepage where the total number of likes can be viewed by users
+## Acceptance Test
+* Confirm that likes are correctly counted and displayed in the correct post
+* Confirm that the number of likes from each post a user makes is added to the total number of likes for a specific user
+* Confirm that the number accurately displays the accumulated number of likes for a specific user
